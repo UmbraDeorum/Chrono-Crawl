@@ -1,0 +1,19 @@
+{
+  "experiment_id": "phase1_3_live_pilot_200",
+  "created_at": "2026-08-17T21:45:26.938802+00:00",
+  "total_pilot_domains": 200,
+  "batch_count": 4,
+  "batch_size": 50,
+  "category_distribution": {
+    "Government": 40,
+    "Long-running companies": 30,
+    "Nonprofits": 30,
+    "Open-source/project sites": 30,
+    "Personal/independent sites": 30,
+    "Universities": 40
+  },
+  "csv_sha256": "69da415f6b10ff3b1f869f68ff46a3b6a281be7cbe8df3e3c279e735f051cd1b",
+  "provenance_sha256": "4d6f7cf5446d1305a78c41eabe88a34707ec80b724797b0021116482ecca5a87",
+  "evidence_sha256": "4be1fec332f053cd4b80bada9337a2c68f0e9a74541d2b384b3c30aba8e699b6",
+  "scoring_sha256": "fb763792bebb8250299c4d3a77a5e5bbf7d6f881c73673d5e9d0812aa1231fc9"
+}
